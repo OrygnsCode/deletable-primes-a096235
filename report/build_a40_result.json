@@ -1,0 +1,15 @@
+{
+  "sequence": "A096235",
+  "a39": 2870837690,
+  "a40": 5641906707,
+  "ratio_a40_a39": 1.965248,
+  "level39_build_count": 2870837690,
+  "level39_popcount": 2870837690,
+  "n_primes_40bit": 20051180846,
+  "l39_build_tiles": 8,
+  "a40_count_tiles": 2,
+  "chunk_size": 134217728,
+  "total_time_s": 711.8,
+  "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+  "timestamp_utc": "2026-06-09T06:22:22.761264+00:00"
+}
